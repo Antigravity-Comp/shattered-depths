@@ -1,0 +1,19 @@
+{
+  "name": "shattered-depths-roguelike",
+  "version": "1.0.0",
+  "description": "Shattered Depths — Procedural Tactical Roguelike Dungeon Crawler with Dynamic Shadowcasting FOV, Telegraphing Boss AI, Relic Synergies & WebAudio Synth",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/engine/game.js",
+  "scripts": {
+    "start": "node ./scripts/serve.mjs",
+    "dev": "node ./scripts/serve.mjs",
+    "build": "node ./scripts/build.mjs",
+    "test": "node --test ./tests/*.test.js",
+    "verify": "node ./scripts/verify-submission.mjs",
+    "prepare-submit": "node ./scripts/prepare-submit.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

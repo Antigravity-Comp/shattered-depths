@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+*.tar.gz
+*.bundle
+.env
+.env.*
+makefun-keypair.json
+*-kit/
+.kit/
+.bundle-out/
